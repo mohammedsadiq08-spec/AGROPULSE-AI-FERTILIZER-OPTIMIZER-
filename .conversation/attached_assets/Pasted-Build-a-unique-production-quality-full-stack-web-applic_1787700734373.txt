@@ -1,0 +1,276 @@
+Build a unique, production-quality full-stack web application called **AgroPulse AI** — an intelligent fertilizer strategy platform for farmers. The application must look premium, modern, visually memorable, and unlike a typical dashboard. It should feel like a mix of precision agriculture, satellite intelligence, and a polished sustainability product.
+
+## Problem to solve
+
+The fertilizer requirement for a crop depends on soil nutrients, crop type and growth stage, previous fertilizer use, weather conditions, water availability, and expected yield. Build a platform that analyzes these factors using machine learning and recommends the most effective fertilizer strategy. Users must be able to compare multiple fertilizer strategies based on expected yield, cost, resource usage, environmental impact, and soil-health effect.
+
+## Core product vision
+
+Create a decision-support platform for farmers, agricultural advisors, and agricultural organizations. The platform should transform complicated soil and weather data into clear, trustworthy, actionable fertilizer guidance.
+
+Do not create a plain admin dashboard. Create an immersive “farm intelligence cockpit” with elegant data visualization, a dark earth-inspired theme, subtle animated gradients, and a strong visual story around soil, crop health, weather, and sustainability.
+
+## Recommended stack
+
+- Frontend: Next.js with TypeScript
+- Styling: Tailwind CSS
+- UI components: shadcn/ui
+- Animation: Framer Motion
+- Charts: Recharts
+- Icons: Lucide React
+- Backend: Next.js API routes or FastAPI
+- Database: PostgreSQL with Prisma ORM
+- ML service: Python with scikit-learn / XGBoost
+- Authentication: Clerk, NextAuth, or a clean demo authentication flow
+- Map: Leaflet or Mapbox
+- Weather: weather API integration with mock fallback data
+
+Use realistic mock data if live external services are not configured.
+
+## Design direction
+
+The design must be exceptional and memorable:
+
+- Use a deep charcoal / midnight background with organic soil-brown surfaces.
+- Use vibrant agricultural accent colors: leaf green, crop yellow, warm orange, soil terracotta, and sky blue.
+- Add a subtle topographic-map pattern or animated particle field in the background.
+- Use glassmorphism sparingly for information panels.
+- Use smooth transitions, hover effects, animated counters, loading skeletons, and chart animations.
+- Use rounded cards, strong visual hierarchy, generous spacing, and clean typography.
+- Include a clear responsive mobile design.
+- Avoid generic stock-dashboard layouts.
+
+The hero dashboard should visually resemble a “digital twin” of the farm: soil health, weather conditions, crop status, and recommended actions should be visible immediately.
+
+## Pages and features
+
+### 1. Landing page
+
+Create a beautiful landing page with:
+
+- Large headline: “Grow More. Waste Less. Know Your Soil.”
+- Supporting text explaining AI-based fertilizer intelligence.
+- Animated farm/soil visualization or interactive layered landscape illustration.
+- CTA buttons: “Analyze My Farm” and “View Demo”
+- Feature cards for Soil Intelligence, Weather-Aware Planning, Yield Prediction, and Sustainable Farming.
+- A comparison preview showing two fertilizer plans side by side.
+- Testimonials/statistics section.
+- Footer with product links and sustainability messaging.
+
+### 2. Authentication
+
+Include sign in, sign up, and demo mode. Demo mode should instantly load a sample farm named “Green Valley Farm.”
+
+### 3. Main farm intelligence dashboard
+
+The dashboard should include:
+
+- Welcome section with farmer name, farm name, crop, and location.
+- Interactive farm overview/map card.
+- Current crop status card.
+- Soil health score out of 100 with color-coded indicator.
+- Weather card with current weather and a 7-day forecast.
+- Nutrient balance visualization for Nitrogen, Phosphorus, Potassium, pH, Organic Carbon, and moisture.
+- Expected yield card.
+- Cost-savings card.
+- AI confidence score.
+- Alerts such as:
+  - “Heavy rainfall expected in 48 hours”
+  - “Nitrogen deficiency detected”
+  - “Avoid fertilizer application tomorrow”
+- Prominent “Generate AI Strategy” button.
+
+### 4. Farm input and soil analysis form
+
+Create a polished multi-step form with a visible progress bar.
+
+Step 1: Farm details  
+- Farm name
+- Location
+- Farm area
+- Soil type
+- Irrigation method
+
+Step 2: Crop information  
+- Crop type
+- Growth stage
+- Planting date
+- Target yield
+
+Step 3: Soil test values  
+- Nitrogen
+- Phosphorus
+- Potassium
+- pH
+- Organic carbon
+- Soil moisture
+- Micronutrients
+
+Step 4: Previous fertilizer history  
+- Fertilizer product
+- Quantity
+- Application date
+- Previous season crop
+- Previous season yield
+
+Step 5: Sustainability preferences  
+- Budget priority
+- Yield priority
+- Soil-health priority
+- Preference for organic fertilizers
+- Water availability
+
+After submission, show an elegant AI analysis loading state with animated soil layers, nutrient particles, and messages such as “Analyzing nutrient gap,” “Reading rainfall risk,” and “Optimizing fertilizer schedule.”
+
+### 5. AI fertilizer recommendation page
+
+Generate a detailed strategy containing:
+
+- Nutrient deficiency summary.
+- Recommended N-P-K requirement.
+- Recommended fertilizers, such as Urea, DAP, MOP, NPK blends, compost, and biofertilizer.
+- Exact quantity per acre/hectare.
+- Estimated cost.
+- Suggested application dates and split application schedule.
+- Weather-aware application warnings.
+- Predicted yield.
+- Soil-health impact score.
+- Environmental risk score.
+- A plain-language “Why this recommendation?” explanation.
+- Ability to download or print the fertilizer plan as a report.
+
+Example insight:
+
+“Your soil nitrogen is below the ideal range for maize. Because moderate rainfall is forecast in two days, apply 40% of the nitrogen today and postpone the remaining dose until after the rainfall period. This reduces nutrient leaching risk and supports your target yield.”
+
+### 6. Strategy comparison page
+
+This is the signature feature of the application.
+
+Allow users to compare at least four fertilizer strategies:
+
+1. Budget Saver  
+2. Maximum Yield  
+3. Balanced Smart Plan  
+4. Soil Regeneration Plan  
+
+Show each strategy in an attractive expandable card. Include:
+
+- Total cost
+- Expected yield
+- Fertilizer quantity
+- Water/resource requirement
+- Soil health score
+- Carbon/environmental impact
+- Nutrient-loss risk
+- AI recommendation badge
+
+Create an interactive comparison chart and radar chart. Let users change priorities with sliders:
+
+- Lower cost
+- Higher yield
+- Better soil health
+- Lower environmental impact
+
+The recommended option should update dynamically according to the user’s priorities.
+
+### 7. Soil health history page
+
+Create a timeline showing soil health across seasons:
+
+- Nitrogen, phosphorus, potassium trends
+- pH trend
+- Organic carbon trend
+- Fertilizer-use history
+- Previous crop yields
+- Soil-health score over time
+
+Include AI-generated observations and warnings, such as:
+“Organic carbon has decreased for three consecutive seasons. Add compost or cover crops to improve long-term soil resilience.”
+
+### 8. Insights and alerts page
+
+Include an intelligent alert feed for:
+
+- Rainfall risk
+- Drought risk
+- Nutrient deficiency
+- Over-fertilization risk
+- Low soil organic carbon
+- High fertilizer cost
+- Optimal application window
+
+Show each alert with severity, visual icon, suggested action, and time relevance.
+
+## ML / recommendation engine
+
+Implement a realistic recommendation engine. If no trained dataset is available, create a hybrid model using agricultural rule logic plus mock ML prediction.
+
+Inputs:
+
+- Crop type
+- Growth stage
+- Soil NPK values
+- pH
+- Organic carbon
+- Soil moisture
+- Farm area
+- Target yield
+- Previous fertilizer application
+- Irrigation method
+- Rainfall forecast
+- Temperature
+- Budget and sustainability preferences
+
+Outputs:
+
+- Estimated nutrient requirement
+- Fertilizer product mix
+- Recommended quantity
+- Split application schedule
+- Predicted yield
+- Cost estimate
+- Soil-health impact score
+- Environmental risk score
+- Confidence score
+
+Include a backend endpoint such as:
+
+`POST /api/recommendation`
+
+It should accept farm and soil data, calculate recommendations, return four strategy options, and explain the recommendation in readable language.
+
+Use crop-specific baseline nutrient requirements. Include at least rice, wheat, maize, tomato, and cotton.
+
+## Database models
+
+Create models for:
+
+- User
+- Farm
+- Field
+- SoilTest
+- CropCycle
+- FertilizerApplication
+- WeatherSnapshot
+- FertilizerStrategy
+- Recommendation
+- SoilHealthHistory
+- Alert
+
+Seed the database with a complete demo account and realistic example data for Green Valley Farm, including a maize crop, soil tests, fertilizer history, weather forecast, and several strategy comparisons.
+
+## Quality requirements
+
+- Fully responsive on desktop, tablet, and mobile.
+- Use accessible color contrast and readable labels.
+- Include form validation and useful errors.
+- Add loading, empty, and error states.
+- Build clean reusable components.
+- Keep API logic separate from UI logic.
+- Use meaningful mock data; avoid lorem ipsum.
+- Make all primary buttons and flows functional.
+- Include a README with setup instructions, architecture overview, API endpoints, and an explanation of the ML recommendation logic.
+- Use a polished demo experience so judges can understand the platform in under two minutes.
+
+The final product should make judges think: “This is not merely a fertilizer calculator; this is a complete AI-powered precision agriculture decision platform.”.create a website using above data

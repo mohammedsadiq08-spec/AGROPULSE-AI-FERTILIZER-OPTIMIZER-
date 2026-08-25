@@ -1,0 +1,28 @@
+kind = "web"
+previewPath = "/"
+title = "AgroPulse AI"
+description = "A premium farm intelligence cockpit that turns soil, crop, and weather data into actionable fertilizer strategies for farmers and advisors."
+version = "1.0.0"
+id = "artifacts/agropulse-ai"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 20472
+
+[services.development]
+run = "pnpm --filter @workspace/agropulse-ai run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/agropulse-ai", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/agropulse-ai/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "20472"
+BASE_PATH = "/"
