@@ -41,6 +41,8 @@ corepack enable
 pnpm install
 pnpm dev
 ```
+## Live Demo
+[Open AgroPulse AI](https://agro-pulse-ai-farm-intelligence--mohammedsadiq08.replit.app)
 
 Open the local URL shown in the terminal.
 
